@@ -8,6 +8,6 @@ permissions:
 
 jobs:
   dependabot:
-    uses: langston-barrett/gha/.github/workflows/merge-dependabot-prs.yml@d0cdf249a9684185d96083c87d078679cd373b28
+    uses: langston-barrett/gha/.github/workflows/merge-dependabot-prs.yml@f269bf530fe74793504ddc12ab30aad4064ffc3b
     with:
       only-patch: false
