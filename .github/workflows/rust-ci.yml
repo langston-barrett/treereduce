@@ -17,7 +17,7 @@ concurrency:
 
 jobs:
   ci:
-    uses: langston-barrett/gha/.github/workflows/rust-ci.yml@d0cdf249a9684185d96083c87d078679cd373b28
+    uses: langston-barrett/gha/.github/workflows/rust-ci.yml@f269bf530fe74793504ddc12ab30aad4064ffc3b
     with:
       bench: false
       os: ubuntu-24.04
